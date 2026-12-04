@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>
-      Elisa Rodríguez Contreras — Project & Development Management, Real Estate
+      Elisa Rodríguez Contreras — Project &amp; Development Management, Real Estate
     </title>
     <meta
       name="description"
@@ -22,510 +22,457 @@
     <!-- Tailwind CSS cargado por CDN -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
-    <!-- Colores y fuentes definidos una sola vez -->
     <style type="text/tailwindcss">
+      /* Colores y fuentes definidos una sola vez */
       @theme {
         --color-ink: #0a0a0a;
         --color-paper: #ffffff;
         --color-surface: #f4f4f4;
         --color-hairline: #e0e0e0;
         --color-subtle: #6b6b6b;
+        --color-on-ink: #ffffff;
         --color-on-ink-muted: #bdbdbd;
 
         --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
         --font-display: "Inter Tight", ui-sans-serif, system-ui, sans-serif;
       }
+
+      /* Estilos de base: se aplican a todas las etiquetas de ese tipo */
+      @layer base {
+        html {
+          scroll-padding-top: 6rem; /* que la cabecera fija no tape el inicio de cada sección */
+        }
+        h1,
+        h2,
+        h3,
+        h4 {
+          font-family: var(--font-display);
+          font-weight: 600;
+          letter-spacing: -0.02em;
+        }
+      }
+
+      /* Clase propia "eyebrow": etiqueta pequeña en mayúsculas y letras espaciadas */
+      @utility eyebrow {
+        font-size: 0.6875rem;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        font-weight: 500;
+      }
     </style>
   </head>
-  <body class="bg-paper text-ink font-sans">
-    <header class="border-b border-hairline">
+  <body class="bg-paper font-sans text-ink antialiased">
+    <!-- ========== CABECERA ========== -->
+    <header class="sticky top-0 z-50 border-b border-hairline bg-paper/95 backdrop-blur">
       <nav
         aria-label="Navegación principal"
-        class="mx-auto max-w-5xl px-5 py-4 flex flex-col gap-3 md:flex-row md:items-center md:justify-between"
+        class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-8 gap-y-3 px-6 py-4 md:px-10"
       >
-        <a href="#perfil" class="font-display text-lg font-semibold"
-          >Elisa Rodríguez Contreras</a
-        >
-        <ul class="flex flex-wrap gap-x-5 gap-y-1 text-sm">
-          <li><a href="#sobre-mi" class="hover:underline">Sobre mí</a></li>
-          <li>
-            <a href="#trayectoria" class="hover:underline"
-              >Trayectoria y proyectos</a
-            >
-          </li>
-          <li>
-            <a href="#competencias" class="hover:underline">Competencias</a>
-          </li>
-          <li>
-            <a
-              href="https://www.linkedin.com/in/elisa-rodriguez-a658a713"
-              class="hover:underline"
-              >LinkedIn</a
-            >
-          </li>
+        <a href="#perfil" class="font-display text-lg tracking-tight" aria-label="Elisa Rodríguez Contreras, ir al inicio">ERC</a>
+
+        <ul class="order-last flex w-full flex-wrap gap-x-5 gap-y-1 text-sm text-subtle lg:order-none lg:w-auto lg:gap-x-8">
+          <li><a href="#sobre-mi" class="hover:text-ink hover:underline hover:underline-offset-4">Sobre mí</a></li>
+          <li><a href="#trayectoria" class="hover:text-ink hover:underline hover:underline-offset-4">Trayectoria y proyectos</a></li>
+          <li><a href="#competencias" class="hover:text-ink hover:underline hover:underline-offset-4">Competencias</a></li>
+          <li><a href="#linkedin" class="hover:text-ink hover:underline hover:underline-offset-4">LinkedIn</a></li>
         </ul>
+
+        <a
+          href="https://www.linkedin.com/in/elisa-rodriguez-a658a713"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Ver perfil en LinkedIn"
+          class="border border-hairline p-2 transition-colors hover:bg-ink hover:text-paper"
+        >
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" /><rect width="4" height="12" x="2" y="9" /><circle cx="4" cy="4" r="2" /></svg>
+        </a>
       </nav>
     </header>
 
     <main>
-      <section id="perfil" class="mx-auto max-w-5xl px-5 py-12 md:py-20">
-        <p class="text-sm text-subtle">01 — Perfil</p>
+      <!-- ========== 01 PERFIL (fondo negro) ========== -->
+      <section id="perfil" class="bg-ink text-on-ink">
+        <div class="mx-auto max-w-7xl px-6 pb-16 pt-16 md:px-10 md:pb-20 md:pt-24">
+          <header class="mb-10 flex items-center gap-4">
+            <p class="eyebrow text-on-ink-muted">01 — Perfil</p>
+            <span class="h-px flex-1 bg-on-ink-muted/40" aria-hidden="true"></span>
+          </header>
 
-        <div class="mt-6 grid gap-10 md:grid-cols-3 md:items-start">
-          <div class="md:col-span-2">
-            <h1
-              class="font-display text-4xl font-semibold leading-tight md:text-5xl"
-            >
-              Elisa Rodríguez Contreras
-            </h1>
-            <p class="mt-4 text-lg font-medium">
-              Directora Senior de Proyectos Real Estate — Desarrollo y
-              Construcción
-            </p>
-            <p class="mt-2 text-subtle">
-              Arquitecta Superior (ETSAM, Madrid) · M.Sc. Real Estate Management
-              (TU Berlín)
-            </p>
-            <p class="mt-2 text-subtle">
-              17 años gestionando proyectos de edificación en Alemania. Desde
-              2025 en Madrid.
-            </p>
-            <p class="mt-8 font-display text-xl md:text-2xl">
-              Estándares alemanes de construcción para el mercado español y DACH
-            </p>
-            <a
-              href="https://www.linkedin.com/in/elisa-rodriguez-a658a713"
-              class="mt-8 inline-block bg-ink px-5 py-3 text-sm font-medium text-paper hover:bg-subtle"
-              >Ver perfil en LinkedIn</a
-            >
+          <div class="grid gap-12 lg:grid-cols-12 lg:gap-16">
+            <div class="lg:col-span-7">
+              <h1 class="text-4xl leading-tight sm:text-5xl xl:text-6xl">Elisa Rodríguez Contreras</h1>
+              <p class="mt-6 max-w-2xl text-lg font-medium sm:text-xl">
+                Directora Senior de Proyectos Real Estate — Desarrollo y Construcción
+              </p>
+              <p class="mt-4 max-w-2xl text-sm text-on-ink-muted tabular-nums">
+                Arquitecta Superior (ETSAM, Madrid) · M.Sc. Real Estate Management (TU Berlín)
+              </p>
+              <p class="mt-8 max-w-xl leading-relaxed text-on-ink/90 tabular-nums">
+                17 años gestionando proyectos de edificación en Alemania. Desde 2025 en Madrid.
+              </p>
+              <p class="eyebrow mt-8 max-w-md text-on-ink-muted">
+                Estándares alemanes de construcción para el mercado español y DACH
+              </p>
+              <a
+                href="https://www.linkedin.com/in/elisa-rodriguez-a658a713"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="mt-10 inline-flex items-center gap-3 border border-on-ink px-6 py-3 text-sm font-medium transition-colors hover:bg-on-ink hover:text-ink"
+              >
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" /><rect width="4" height="12" x="2" y="9" /><circle cx="4" cy="4" r="2" /></svg>
+                Ver perfil en LinkedIn
+              </a>
+            </div>
+
+            <figure class="w-full max-w-sm lg:col-span-5 lg:ml-auto">
+              <div class="relative aspect-4/5 overflow-hidden border border-on-ink-muted/60 bg-on-ink/5">
+                <img
+                  src="img/elisa-rodriguez-portrait.webp"
+                  alt="Retrato de Elisa Rodríguez Contreras con blusa azul marino, sobre fondo gris claro"
+                  width="1440"
+                  height="1920"
+                  class="h-full w-full object-cover object-top grayscale"
+                />
+                <span class="absolute left-4 top-4 h-8 w-8 border-l border-t border-on-ink-muted/60" aria-hidden="true"></span>
+                <span class="absolute bottom-4 right-4 h-8 w-8 border-b border-r border-on-ink-muted/60" aria-hidden="true"></span>
+              </div>
+            </figure>
           </div>
-
-          <img
-            src="img/elisa-rodriguez-portrait.webp"
-            alt="Retrato de Elisa Rodríguez Contreras con blusa azul marino, sobre fondo gris claro"
-            width="1440"
-            height="1920"
-            class="w-full max-w-xs bg-surface md:max-w-none"
-          />
         </div>
 
-        <ul
-          class="mt-12 grid grid-cols-2 gap-6 border-t border-hairline pt-8 md:grid-cols-4"
-        >
-          <li>
-            <p class="font-display text-3xl font-semibold">17+</p>
-            <p class="mt-1 text-sm text-subtle">
-              años en real estate y construcción
-            </p>
-          </li>
-          <li>
-            <p class="font-display text-3xl font-semibold">3</p>
-            <p class="mt-1 text-sm text-subtle">
-              perspectivas: arquitectura, promotor, contratista general
-            </p>
-          </li>
-          <li>
-            <p class="font-display text-3xl font-semibold">158</p>
-            <p class="mt-1 text-sm text-subtle">
-              viviendas totalmente eléctricas entregadas
-            </p>
-          </li>
-          <li>
-            <p class="font-display text-3xl font-semibold">4×</p>
-            <p class="mts-1 text-sm text-subtle">
-              certificación Platinum (LEED · DGNB · WELL · WiredScore)
-            </p>
-          </li>
-        </ul>
+        <!-- Cifras clave -->
+        <div class="border-t border-on-ink-muted/30">
+          <ul class="mx-auto grid max-w-7xl grid-cols-1 gap-y-10 px-6 py-14 sm:grid-cols-2 md:px-10 lg:grid-cols-4 lg:gap-x-8">
+            <li class="lg:border-l lg:border-on-ink-muted/30 lg:pl-6 lg:first:border-l-0 lg:first:pl-0">
+              <p class="font-display text-3xl leading-none xl:text-4xl">17+</p>
+              <p class="mt-3 text-sm leading-snug text-on-ink-muted">años en real estate y construcción</p>
+            </li>
+            <li class="lg:border-l lg:border-on-ink-muted/30 lg:pl-6">
+              <p class="font-display text-3xl leading-none xl:text-4xl">3</p>
+              <p class="mt-3 text-sm leading-snug text-on-ink-muted">perspectivas: arquitectura, promotor, contratista general</p>
+            </li>
+            <li class="lg:border-l lg:border-on-ink-muted/30 lg:pl-6">
+              <p class="font-display text-3xl leading-none xl:text-4xl">158</p>
+              <p class="mt-3 text-sm leading-snug text-on-ink-muted">viviendas totalmente eléctricas entregadas</p>
+            </li>
+            <li class="lg:border-l lg:border-on-ink-muted/30 lg:pl-6">
+              <p class="font-display text-3xl leading-none xl:text-4xl">4×</p>
+              <p class="mt-3 text-sm leading-snug text-on-ink-muted">certificación Platinum (LEED · DGNB · WELL · WiredScore)</p>
+            </li>
+          </ul>
+        </div>
       </section>
-      <section
-        id="sobre-mi"
-        class="mx-auto max-w-5xl border-t border-hairline px-5 py-12 md:py-20"
-      >
-        <h2 class="text-sm text-subtle">02 — Sobre mí</h2>
 
-        <p class="mt-6 max-w-3xl text-lg leading-relaxed">
-          Me formé como arquitecta en Madrid y en 2009 empecé mi carrera en
-          Alemania, en gmp, uno de los grandes estudios de arquitectura de
-          Europa. Doce años después pasé al lado del promotor, con HB Reavis, y
-          después al del contratista general, con Hohental, donde dirigí 158
-          viviendas hasta su entrega. Por el camino cursé el Máster en Real
-          Estate Management de la TU Berlín para sumar la mirada económica a la
-          técnica.
-        </p>
-        <p class="mt-4 max-w-3xl text-lg leading-relaxed">
-          Haber vivido el proyecto desde las tres posiciones —quien lo diseña,
-          quien lo promueve y quien lo construye— define mi forma de trabajar:
-          entender qué necesita cada parte y llevar el proyecto hasta la
-          entrega. Desde 2025 vivo de nuevo en Madrid.
-        </p>
+      <hr class="border-dashed border-hairline" />
 
-        <h3 class="mt-12 font-display text-2xl font-semibold">
-          Tres perspectivas del mismo proyecto
-        </h3>
-
-        <ul class="mt-6 grid gap-6 md:grid-cols-3">
-          <li class="bg-surface p-6">
-            <h4 class="font-display text-lg font-semibold">Arquitectura</h4>
-            <p class="mt-1 text-sm text-subtle">gmp · 2009–2021</p>
-            <p class="mt-4">
-              12 años en uno de los principales estudios de Europa, de
-              arquitecta a Chief Architect en proyectos PPP con Hochtief AG.
-            </p>
-          </li>
-          <li class="bg-surface p-6">
-            <h4 class="font-display text-lg font-semibold">Promotor</h4>
-            <p class="mt-1 text-sm text-subtle">HB Reavis · 2021–2023</p>
-            <p class="mt-4">
-              Coordinación del diseño de un edificio de oficinas premium con
-              certificaciones Platinum, en el lado del promotor.
-            </p>
-          </li>
-          <li class="bg-surface p-6">
-            <h4 class="font-display text-lg font-semibold">
-              Contratista general
-            </h4>
-            <p class="mt-1 text-sm text-subtle">Hohental · 2023–2026</p>
-            <p class="mt-4">
-              Dirección de proyecto de 158 viviendas hasta la entrega, como
-              principal interlocutora ante cliente y dirección.
-            </p>
-          </li>
-        </ul>
-      </section>
-      <section
-        id="trayectoria"
-        class="mx-auto max-w-5xl border-t border-hairline px-5 py-12 md:py-20"
-      >
-        <h2 class="text-sm text-subtle">03 — Trayectoria y proyectos</h2>
-
-        <!-- Puestos -->
-        <article
-          class="mt-8 grid gap-4 border-b border-hairline pb-8 md:grid-cols-3"
-        >
-          <header>
-            <h3 class="font-display text-xl font-semibold">
-              Hohental Plan- und Generalbau GmbH
-            </h3>
-            <p class="mt-1 text-sm text-subtle">Berlín · 10/2023 – 06/2026</p>
+      <!-- ========== 02 SOBRE MÍ ========== -->
+      <section id="sobre-mi" class="bg-paper">
+        <div class="mx-auto max-w-7xl px-6 py-20 md:px-10 md:py-28">
+          <header class="mb-10 flex items-center gap-4">
+            <h2 class="eyebrow font-sans text-subtle">02 — Sobre mí</h2>
+            <span class="h-px flex-1 bg-hairline" aria-hidden="true"></span>
           </header>
-          <div class="md:col-span-2">
-            <p class="font-medium">
-              Directora de Proyecto (planificación y construcción general)
-            </p>
-            <ul class="mt-3 list-disc space-y-1 pl-5">
-              <li>
-                Principal interlocutora y responsable del proyecto ante cliente
-                y dirección, del diseño de ejecución a la entrega.
-              </li>
-              <li>
-                Equipo de 10–15 personas internas y 10–15 consultores externos;
-                coordinación de 50–60 personas en obra.
-              </li>
-              <li>
-                Cronograma integrado y ruta crítica (MS Project); control de
-                costes y mejora del presupuesto.
-              </li>
-              <li>Negociación con cliente, proyectistas y contratistas.</li>
-            </ul>
+
+          <div class="grid lg:grid-cols-12">
+            <div class="space-y-6 lg:col-span-8 lg:col-start-3">
+              <p class="text-lg leading-relaxed text-subtle">
+                Me formé como arquitecta en Madrid y en 2009 empecé mi carrera en Alemania, en gmp, uno de los grandes estudios de arquitectura de Europa. Doce años después pasé al lado del promotor, con HB Reavis, y después al del contratista general, con Hohental, donde dirigí 158 viviendas hasta su entrega. Por el camino cursé el Máster en Real Estate Management de la TU Berlín para sumar la mirada económica a la técnica.
+              </p>
+              <p class="text-lg leading-relaxed text-subtle">
+                Haber vivido el proyecto desde las tres posiciones —quien lo diseña, quien lo promueve y quien lo construye— define mi forma de trabajar: entender qué necesita cada parte y llevar el proyecto hasta la entrega. Desde 2025 vivo de nuevo en Madrid.
+              </p>
+            </div>
           </div>
-        </article>
 
-        <article
-          class="mt-8 grid gap-4 border-b border-hairline pb-8 md:grid-cols-3"
-        >
-          <header>
-            <h3 class="font-display text-xl font-semibold">
-              HB Reavis Germany GmbH
-            </h3>
-            <p class="mt-1 text-sm text-subtle">Berlín · 09/2021 – 06/2023</p>
-          </header>
-          <div class="md:col-span-2">
-            <p class="font-medium">Design Coordinator (lado promotor)</p>
-            <ul class="mt-3 list-disc space-y-1 pl-5">
-              <li>
-                Dirección del proceso completo de diseño técnico de
-                PLTFRM.berlin, del concepto al permiso y la licitación.
-              </li>
-              <li>Coordinación diaria de 15–20 participantes.</li>
-              <li>
-                Integración de certificaciones LEED, DGNB, WELL y WiredScore.
-              </li>
-              <li>
-                Pliegos de alcance y licitación (HOAI), estándares BIM (Revit),
-                control de cambios para mantener el presupuesto.
-              </li>
-            </ul>
-          </div>
-        </article>
+          <h3 class="mt-20 text-2xl sm:text-3xl">Tres perspectivas del mismo proyecto</h3>
 
-        <article class="mt-8 grid gap-4 md:grid-cols-3">
-          <header>
-            <h3 class="font-display text-xl font-semibold">
-              gmp · von Gerkan, Marg und Partner
-            </h3>
-            <p class="mt-1 text-sm text-subtle">Alemania · 05/2009 – 08/2021</p>
-          </header>
-          <div class="md:col-span-2">
-            <p class="font-medium">
-              Arquitecta → Senior Architect → Chief Architect
-            </p>
-            <ul class="mt-3 list-disc space-y-1 pl-5">
-              <li>
-                Proyectos públicos y privados de gran escala en todas las fases
-                del HOAI (LP 1–9), en Alemania e internacionalmente.
-              </li>
-              <li>Proyectos PPP con Hochtief AG de hasta 20.000 m².</li>
-              <li>
-                Equipos de hasta 5 arquitectos y ~15 consultores externos.
-              </li>
-              <li>
-                Rehabilitación y cambio de uso del edificio protegido
-                Peter-Behrens-Bau (Haus C), Berlín.
-              </li>
-              <li>
-                Concursos ganados, entre ellos un 1er premio (Helmholtz,
-                Múnich).
-              </li>
-            </ul>
-          </div>
-        </article>
-
-        <!-- Proyectos -->
-        <h3 class="mt-16 font-display text-2xl font-semibold">
-          Proyectos seleccionados
-        </h3>
-
-        <ul class="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          <li class="border border-hairline p-6">
-            <p class="inline-block border border-ink px-2 py-0.5 text-xs">
-              Contratista general
-            </p>
-            <h4 class="mt-3 font-display text-lg font-semibold">
-              Lückstraße 33–37
-            </h4>
-            <p class="text-sm text-subtle">Berlín · 2023–2026</p>
-            <p class="mt-2 text-sm font-medium">Directora de Proyecto</p>
-            <ul class="mt-3 list-disc space-y-1 pl-5 text-sm">
-              <li>
-                Residencial, 158 viviendas totalmente eléctricas (~50 % con
-                financiación pública) + 6 locales
-              </li>
-              <li>
-                Parcela de ~11.000 m² · ~12.000 m² útiles + 800 m² comercial
-              </li>
-              <li>KfW-55, fotovoltaica y aerotermia</li>
-              <li>Cliente: HOWOGE (vivienda pública de Berlín)</li>
-              <li>Construido</li>
-            </ul>
-          </li>
-
-          <li class="border border-hairline p-6">
-            <p class="inline-block border border-ink px-2 py-0.5 text-xs">
-              Promotor
-            </p>
-            <h4 class="mt-3 font-display text-lg font-semibold">
-              PLTFRM.berlin
-            </h4>
-            <p class="text-sm text-subtle">Berlín · 2021–2023</p>
-            <p class="mt-2 text-sm font-medium">Design Coordinator</p>
-            <ul class="mt-3 list-disc space-y-1 pl-5 text-sm">
-              <li>Oficinas premium totalmente eléctricas</li>
-              <li>~36.000 m² construidos</li>
-              <li>LEED Platinum + Zero Carbon</li>
-              <li>DGNB Platinum + Climate Positive</li>
-              <li>WELL Platinum · WiredScore Platinum · Smart Building</li>
-            </ul>
-          </li>
-
-          <li class="border border-hairline p-6">
-            <p class="inline-block border border-ink px-2 py-0.5 text-xs">
-              Arquitectura
-            </p>
-            <h4 class="mt-3 font-display text-lg font-semibold">
-              Sede AOK Mittelfranken
-            </h4>
-            <p class="text-sm text-subtle">Núremberg · 2017–2018</p>
-            <p class="mt-2 text-sm font-medium">Chief Architect</p>
-            <ul class="mt-3 list-disc space-y-1 pl-5 text-sm">
-              <li>Oficinas, 600 puestos de trabajo</li>
-              <li>~20.000 m² construidos</li>
-              <li>PPP con Hochtief AG</li>
-            </ul>
-          </li>
-
-          <li class="border border-hairline p-6">
-            <p class="inline-block border border-ink px-2 py-0.5 text-xs">
-              Arquitectura
-            </p>
-            <h4 class="mt-3 font-display text-lg font-semibold">
-              Edificio administrativo DRV
-            </h4>
-            <p class="text-sm text-subtle">Wurzburgo · 2015–2017</p>
-            <p class="mt-2 text-sm font-medium">Senior Architect</p>
-            <ul class="mt-3 list-disc space-y-1 pl-5 text-sm">
-              <li>Oficinas, 250 puestos</li>
-              <li>~8.000 m² construidos</li>
-              <li>PPP con Hochtief AG · Construido</li>
-            </ul>
-          </li>
-
-          <li class="border border-hairline p-6">
-            <p class="inline-block border border-ink px-2 py-0.5 text-xs">
-              Arquitectura
-            </p>
-            <h4 class="mt-3 font-display text-lg font-semibold">
-              Casa de ensayos Ballett am Rhein
-            </h4>
-            <p class="text-sm text-subtle">Düsseldorf · 2014</p>
-            <p class="mt-2 text-sm font-medium">Arquitecta</p>
-            <ul class="mt-3 list-disc space-y-1 pl-5 text-sm">
-              <li>Equipamiento cultural</li>
-              <li>4.500 m² construidos</li>
-              <li>PPP con Hochtief AG</li>
-              <li>Construido en 10 meses</li>
-            </ul>
-          </li>
-
-          <li class="border border-hairline p-6">
-            <p class="inline-block border border-ink px-2 py-0.5 text-xs">
-              Arquitectura
-            </p>
-            <h4 class="mt-3 font-display text-lg font-semibold">
-              Transfer Center, Helmholtz Zentrum
-            </h4>
-            <p class="text-sm text-subtle">Múnich · 2012–2013</p>
-            <p class="mt-2 text-sm font-medium">Arquitecta</p>
-            <ul class="mt-3 list-disc space-y-1 pl-5 text-sm">
-              <li>Oficinas + centro de conferencias</li>
-              <li>~8.000 m²</li>
-              <li>Concurso PPP cerrado con Hochtief AG</li>
-              <li>1er premio</li>
-            </ul>
-          </li>
-        </ul>
-
-        <p class="mt-6 text-sm text-subtle">
-          Cifras redondeadas o expresadas en rangos.
-        </p>
+          <ul class="mt-10 grid gap-px bg-hairline md:grid-cols-3">
+            <li class="border-t-2 border-t-transparent bg-paper p-8 transition-colors hover:border-t-ink">
+              <h4 class="text-xl">Arquitectura</h4>
+              <p class="mt-2 text-xs uppercase tracking-widest text-subtle tabular-nums">gmp · 2009–2021</p>
+              <p class="mt-6 text-sm leading-relaxed text-subtle">12 años en uno de los principales estudios de Europa, de arquitecta a Chief Architect en proyectos PPP con Hochtief AG.</p>
+            </li>
+            <li class="border-t-2 border-t-transparent bg-paper p-8 transition-colors hover:border-t-ink">
+              <h4 class="text-xl">Promotor</h4>
+              <p class="mt-2 text-xs uppercase tracking-widest text-subtle tabular-nums">HB Reavis · 2021–2023</p>
+              <p class="mt-6 text-sm leading-relaxed text-subtle">Coordinación del diseño de un edificio de oficinas premium con certificaciones Platinum, en el lado del promotor.</p>
+            </li>
+            <li class="border-t-2 border-t-transparent bg-paper p-8 transition-colors hover:border-t-ink">
+              <h4 class="text-xl">Contratista general</h4>
+              <p class="mt-2 text-xs uppercase tracking-widest text-subtle tabular-nums">Hohental · 2023–2026</p>
+              <p class="mt-6 text-sm leading-relaxed text-subtle">Dirección de proyecto de 158 viviendas hasta la entrega, como principal interlocutora ante cliente y dirección.</p>
+            </li>
+          </ul>
+        </div>
       </section>
-      <section
-        id="competencias"
-        class="mx-auto max-w-5xl border-t border-hairline px-5 py-12 md:py-20"
-      >
-        <h2 class="text-sm text-subtle">04 — Competencias y formación</h2>
 
-        <!-- Competencias: 4 grupos -->
-        <ul class="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-          <li>
-            <h3 class="font-display text-lg font-semibold">
-              Gestión de proyecto
-            </h3>
-            <ul class="mt-3 space-y-1 text-sm text-subtle">
-              <li>Ciclo completo</li>
-              <li>Plazos y ruta crítica (MS Project)</li>
-              <li>Cambios y riesgos</li>
-              <li>Equipos multidisciplinares</li>
-              <li>Interlocución con cliente y dirección</li>
-            </ul>
-          </li>
-          <li>
-            <h3 class="font-display text-lg font-semibold">
-              Coste y contratación
-            </h3>
-            <ul class="mt-3 space-y-1 text-sm text-subtle">
-              <li>Control de costes</li>
-              <li>Mejora del presupuesto</li>
-              <li>Licitación y contratos</li>
-              <li>Pliegos de alcance</li>
-            </ul>
-          </li>
-          <li>
-            <h3 class="font-display text-lg font-semibold">
-              Sostenibilidad y técnica
-            </h3>
-            <ul class="mt-3 space-y-1 text-sm text-subtle">
-              <li>LEED</li>
-              <li>DGNB</li>
-              <li>WELL</li>
-              <li>Vivienda totalmente eléctrica</li>
-              <li>BIM</li>
-            </ul>
-          </li>
-          <li>
-            <h3 class="font-display text-lg font-semibold">Real estate</h3>
-            <ul class="mt-3 space-y-1 text-sm text-subtle">
-              <li>Viabilidad y rentabilidad</li>
-              <li>Ratios y cash flow</li>
-              <li>Entornos multiculturales</li>
-              <li>Español (nativo)</li>
-              <li>Alemán (profesional completo)</li>
-              <li>Inglés (profesional completo)</li>
-            </ul>
-          </li>
-        </ul>
+      <hr class="border-dashed border-hairline" />
 
-        <!-- Formación -->
-        <h3 class="mt-16 font-display text-2xl font-semibold">
-          Formación y colegiación
-        </h3>
-        <ul class="mt-6 divide-y divide-hairline border-y border-hairline">
-          <li class="py-3">
-            2026 · Colegiada, Colegio Oficial de Arquitectos de Madrid (COAM)
-          </li>
-          <li class="py-3">
-            2026 · Máster en Inteligencia Artificial para profesionales —
-            thePower Business School
-          </li>
-          <li class="py-3">
-            2023 · Project Management Basic Certification (GPM, según IPMA)
-          </li>
-          <li class="py-3">
-            2022–2023 · Construcción y rehabilitación sostenibles — GeWeB
-            (Gesellschaft für Weiterbildung im Bauwesen)
-          </li>
-          <li class="py-3">
-            2017–2021 · M.Sc. Real Estate Management — Technische Universität
-            Berlin
-          </li>
-          <li class="py-3">
-            2017 y 2019 · Real Estate Investment &amp; Finance Workshop —
-            Fordham University (Berlín y Nueva York)
-          </li>
-          <li class="py-3">
-            2017–2026 · Miembro de la Architektenkammer Berlin
-          </li>
-          <li class="py-3">
-            2000–2009 · Arquitecta Superior — ETSAM, Universidad Politécnica de
-            Madrid (Erasmus en FH Frankfurt, 2005–2006)
-          </li>
-        </ul>
+      <!-- ========== 03 TRAYECTORIA Y PROYECTOS (fondo gris claro) ========== -->
+      <section id="trayectoria" class="bg-surface">
+        <div class="mx-auto max-w-7xl px-6 py-20 md:px-10 md:py-28">
+          <header class="mb-10 flex items-center gap-4">
+            <h2 class="eyebrow font-sans text-subtle">03 — Trayectoria y proyectos</h2>
+            <span class="h-px flex-1 bg-hairline" aria-hidden="true"></span>
+          </header>
+
+          <!-- Puestos: fechas | empresa | rol · ciudad, y los puntos clave debajo -->
+          <div class="border-t border-hairline">
+            <article class="border-b border-hairline py-6">
+              <header class="grid gap-1 md:grid-cols-12 md:items-baseline md:gap-4">
+                <p class="text-xs uppercase tracking-widest text-subtle tabular-nums md:col-span-3">10/2023 – 06/2026</p>
+                <h3 class="text-lg leading-tight md:col-span-5">Hohental Plan- und Generalbau GmbH</h3>
+                <p class="text-sm text-subtle md:col-span-4">Directora de Proyecto (planificación y construcción general) · Berlín</p>
+              </header>
+              <ul class="mt-4 grid gap-3 text-sm leading-relaxed text-subtle tabular-nums md:grid-cols-12">
+                <li class="md:col-span-9 md:col-start-4">Principal interlocutora y responsable del proyecto ante cliente y dirección, del diseño de ejecución a la entrega.</li>
+                <li class="md:col-span-9 md:col-start-4">Equipo de 10–15 personas internas y 10–15 consultores externos; coordinación de 50–60 personas en obra.</li>
+                <li class="md:col-span-9 md:col-start-4">Cronograma integrado y ruta crítica (MS Project); control de costes y mejora del presupuesto.</li>
+                <li class="md:col-span-9 md:col-start-4">Negociación con cliente, proyectistas y contratistas.</li>
+              </ul>
+            </article>
+
+            <article class="border-b border-hairline py-6">
+              <header class="grid gap-1 md:grid-cols-12 md:items-baseline md:gap-4">
+                <p class="text-xs uppercase tracking-widest text-subtle tabular-nums md:col-span-3">09/2021 – 06/2023</p>
+                <h3 class="text-lg leading-tight md:col-span-5">HB Reavis Germany GmbH</h3>
+                <p class="text-sm text-subtle md:col-span-4">Design Coordinator (lado promotor) · Berlín</p>
+              </header>
+              <ul class="mt-4 grid gap-3 text-sm leading-relaxed text-subtle tabular-nums md:grid-cols-12">
+                <li class="md:col-span-9 md:col-start-4">Dirección del proceso completo de diseño técnico de PLTFRM.berlin, del concepto al permiso y la licitación.</li>
+                <li class="md:col-span-9 md:col-start-4">Coordinación diaria de 15–20 participantes.</li>
+                <li class="md:col-span-9 md:col-start-4">Integración de certificaciones LEED, DGNB, WELL y WiredScore.</li>
+                <li class="md:col-span-9 md:col-start-4">Pliegos de alcance y licitación (HOAI), estándares BIM (Revit), control de cambios para mantener el presupuesto.</li>
+              </ul>
+            </article>
+
+            <article class="border-b border-hairline py-6">
+              <header class="grid gap-1 md:grid-cols-12 md:items-baseline md:gap-4">
+                <p class="text-xs uppercase tracking-widest text-subtle tabular-nums md:col-span-3">05/2009 – 08/2021</p>
+                <h3 class="text-lg leading-tight md:col-span-5">gmp · von Gerkan, Marg und Partner</h3>
+                <p class="text-sm text-subtle md:col-span-4">Arquitecta → Senior Architect → Chief Architect · Alemania</p>
+              </header>
+              <ul class="mt-4 grid gap-3 text-sm leading-relaxed text-subtle tabular-nums md:grid-cols-12">
+                <li class="md:col-span-9 md:col-start-4">Proyectos públicos y privados de gran escala en todas las fases del HOAI (LP 1–9), en Alemania e internacionalmente.</li>
+                <li class="md:col-span-9 md:col-start-4">Proyectos PPP con Hochtief AG de hasta 20.000 m².</li>
+                <li class="md:col-span-9 md:col-start-4">Equipos de hasta 5 arquitectos y ~15 consultores externos.</li>
+                <li class="md:col-span-9 md:col-start-4">Rehabilitación y cambio de uso del edificio protegido Peter-Behrens-Bau (Haus C), Berlín.</li>
+                <li class="md:col-span-9 md:col-start-4">Concursos ganados, entre ellos un 1er premio (Helmholtz, Múnich).</li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Proyectos: tarjetas blancas con pictograma -->
+          <h3 class="mt-20 text-2xl sm:text-3xl">Proyectos seleccionados</h3>
+
+          <ul class="mt-10 grid gap-6 sm:grid-cols-2 xl:grid-cols-3">
+            <li class="flex flex-col items-start border border-hairline bg-paper p-7 transition-colors hover:border-ink">
+              <!-- Pictograma: residencial -->
+              <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M6 42V20l12-8 12 8v22" /><path d="M30 42V26h12v16" /><path d="M12 26h12M12 32h12M12 38h12M34 32h4M34 38h4" /><path d="M2 42h44" /></svg>
+              <p class="eyebrow mt-6 bg-ink px-2 py-1 text-paper">Contratista general</p>
+              <h4 class="mt-4 text-lg leading-tight">Lückstraße 33–37</h4>
+              <p class="mt-1 text-xs uppercase tracking-widest text-subtle tabular-nums">Berlín · 2023–2026</p>
+              <p class="mt-3 text-sm text-subtle">Directora de Proyecto</p>
+              <ul class="mt-5 w-full space-y-2 border-t border-hairline pt-5 text-sm text-subtle tabular-nums">
+                <li class="leading-snug">Residencial, 158 viviendas totalmente eléctricas (~50 % con financiación pública) + 6 locales</li>
+                <li class="leading-snug">Parcela de ~11.000 m² · ~12.000 m² útiles + 800 m² comercial</li>
+                <li class="leading-snug">KfW-55, fotovoltaica y aerotermia</li>
+                <li class="leading-snug">Cliente: HOWOGE (vivienda pública de Berlín)</li>
+                <li class="leading-snug">Construido</li>
+              </ul>
+            </li>
+
+            <li class="flex flex-col items-start border border-hairline bg-paper p-7 transition-colors hover:border-ink">
+              <!-- Pictograma: oficinas -->
+              <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M8 42V8h32v34" /><path d="M14 14h8v8h-8zM26 14h8v8h-8zM14 28h8v8h-8zM26 28h8v8h-8z" /><path d="M2 42h44" /></svg>
+              <p class="eyebrow mt-6 bg-ink px-2 py-1 text-paper">Promotor</p>
+              <h4 class="mt-4 text-lg leading-tight">PLTFRM.berlin</h4>
+              <p class="mt-1 text-xs uppercase tracking-widest text-subtle tabular-nums">Berlín · 2021–2023</p>
+              <p class="mt-3 text-sm text-subtle">Design Coordinator</p>
+              <ul class="mt-5 w-full space-y-2 border-t border-hairline pt-5 text-sm text-subtle tabular-nums">
+                <li class="leading-snug">Oficinas premium totalmente eléctricas</li>
+                <li class="leading-snug">~36.000 m² construidos</li>
+                <li class="leading-snug">LEED Platinum + Zero Carbon</li>
+                <li class="leading-snug">DGNB Platinum + Climate Positive</li>
+                <li class="leading-snug">WELL Platinum · WiredScore Platinum · Smart Building</li>
+              </ul>
+            </li>
+
+            <li class="flex flex-col items-start border border-hairline bg-paper p-7 transition-colors hover:border-ink">
+              <!-- Pictograma: oficinas -->
+              <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M8 42V8h32v34" /><path d="M14 14h8v8h-8zM26 14h8v8h-8zM14 28h8v8h-8zM26 28h8v8h-8z" /><path d="M2 42h44" /></svg>
+              <p class="eyebrow mt-6 bg-ink px-2 py-1 text-paper">Arquitectura</p>
+              <h4 class="mt-4 text-lg leading-tight">Sede AOK Mittelfranken</h4>
+              <p class="mt-1 text-xs uppercase tracking-widest text-subtle tabular-nums">Núremberg · 2017–2018</p>
+              <p class="mt-3 text-sm text-subtle">Chief Architect</p>
+              <ul class="mt-5 w-full space-y-2 border-t border-hairline pt-5 text-sm text-subtle tabular-nums">
+                <li class="leading-snug">Oficinas, 600 puestos de trabajo</li>
+                <li class="leading-snug">~20.000 m² construidos</li>
+                <li class="leading-snug">PPP con Hochtief AG</li>
+              </ul>
+            </li>
+
+            <li class="flex flex-col items-start border border-hairline bg-paper p-7 transition-colors hover:border-ink">
+              <!-- Pictograma: oficinas -->
+              <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M8 42V8h32v34" /><path d="M14 14h8v8h-8zM26 14h8v8h-8zM14 28h8v8h-8zM26 28h8v8h-8z" /><path d="M2 42h44" /></svg>
+              <p class="eyebrow mt-6 bg-ink px-2 py-1 text-paper">Arquitectura</p>
+              <h4 class="mt-4 text-lg leading-tight">Edificio administrativo DRV</h4>
+              <p class="mt-1 text-xs uppercase tracking-widest text-subtle tabular-nums">Wurzburgo · 2015–2017</p>
+              <p class="mt-3 text-sm text-subtle">Senior Architect</p>
+              <ul class="mt-5 w-full space-y-2 border-t border-hairline pt-5 text-sm text-subtle tabular-nums">
+                <li class="leading-snug">Oficinas, 250 puestos</li>
+                <li class="leading-snug">~8.000 m² construidos</li>
+                <li class="leading-snug">PPP con Hochtief AG · Construido</li>
+              </ul>
+            </li>
+
+            <li class="flex flex-col items-start border border-hairline bg-paper p-7 transition-colors hover:border-ink">
+              <!-- Pictograma: cultural -->
+              <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M4 18 24 6l20 12" /><path d="M8 18v24M16 18v24M24 18v24M32 18v24M40 18v24" /><path d="M2 42h44M4 18h40" /></svg>
+              <p class="eyebrow mt-6 bg-ink px-2 py-1 text-paper">Arquitectura</p>
+              <h4 class="mt-4 text-lg leading-tight">Casa de ensayos Ballett am Rhein</h4>
+              <p class="mt-1 text-xs uppercase tracking-widest text-subtle tabular-nums">Düsseldorf · 2014</p>
+              <p class="mt-3 text-sm text-subtle">Arquitecta</p>
+              <ul class="mt-5 w-full space-y-2 border-t border-hairline pt-5 text-sm text-subtle tabular-nums">
+                <li class="leading-snug">Equipamiento cultural</li>
+                <li class="leading-snug">4.500 m² construidos</li>
+                <li class="leading-snug">PPP con Hochtief AG</li>
+                <li class="leading-snug">Construido en 10 meses</li>
+              </ul>
+            </li>
+
+            <li class="flex flex-col items-start border border-hairline bg-paper p-7 transition-colors hover:border-ink">
+              <!-- Pictograma: oficinas -->
+              <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M8 42V8h32v34" /><path d="M14 14h8v8h-8zM26 14h8v8h-8zM14 28h8v8h-8zM26 28h8v8h-8z" /><path d="M2 42h44" /></svg>
+              <p class="eyebrow mt-6 bg-ink px-2 py-1 text-paper">Arquitectura</p>
+              <h4 class="mt-4 text-lg leading-tight">Transfer Center, Helmholtz Zentrum</h4>
+              <p class="mt-1 text-xs uppercase tracking-widest text-subtle tabular-nums">Múnich · 2012–2013</p>
+              <p class="mt-3 text-sm text-subtle">Arquitecta</p>
+              <ul class="mt-5 w-full space-y-2 border-t border-hairline pt-5 text-sm text-subtle tabular-nums">
+                <li class="leading-snug">Oficinas + centro de conferencias</li>
+                <li class="leading-snug">~8.000 m²</li>
+                <li class="leading-snug">Concurso PPP cerrado con Hochtief AG</li>
+                <li class="leading-snug">1er premio</li>
+              </ul>
+            </li>
+          </ul>
+
+          <p class="mt-8 text-xs text-subtle">Cifras redondeadas o expresadas en rangos.</p>
+        </div>
       </section>
-      <section id="linkedin" class="bg-ink px-5 py-16 text-paper md:py-24">
-        <div class="mx-auto max-w-5xl">
-          <h2 class="text-sm text-on-ink-muted">05 — LinkedIn</h2>
-          <p class="mt-6 max-w-2xl font-display text-2xl md:text-3xl">
+
+      <hr class="border-dashed border-hairline" />
+
+      <!-- ========== 04 COMPETENCIAS Y FORMACIÓN ========== -->
+      <section id="competencias" class="bg-paper">
+        <div class="mx-auto max-w-7xl px-6 py-20 md:px-10 md:py-28">
+          <header class="mb-10 flex items-center gap-4">
+            <h2 class="eyebrow font-sans text-subtle">04 — Competencias y formación</h2>
+            <span class="h-px flex-1 bg-hairline" aria-hidden="true"></span>
+          </header>
+
+          <!-- Competencias: 4 grupos con cada punto en una cajita -->
+          <ul class="grid gap-12 md:grid-cols-2 xl:grid-cols-4">
+            <li>
+              <h3 class="border-b border-hairline pb-3 text-base">Gestión de proyecto</h3>
+              <ul class="mt-5 flex flex-wrap gap-2">
+                <li class="border border-hairline px-3 py-1.5 text-xs text-subtle">Ciclo completo</li>
+                <li class="border border-hairline px-3 py-1.5 text-xs text-subtle">Plazos y ruta crítica (MS Project)</li>
+                <li class="border border-hairline px-3 py-1.5 text-xs text-subtle">Cambios y riesgos</li>
+                <li class="border border-hairline px-3 py-1.5 text-xs text-subtle">Equipos multidisciplinares</li>
+                <li class="border border-hairline px-3 py-1.5 text-xs text-subtle">Interlocución con cliente y dirección</li>
+              </ul>
+            </li>
+            <li>
+              <h3 class="border-b border-hairline pb-3 text-base">Coste y contratación</h3>
+              <ul class="mt-5 flex flex-wrap gap-2">
+                <li class="border border-hairline px-3 py-1.5 text-xs text-subtle">Control de costes</li>
+                <li class="border border-hairline px-3 py-1.5 text-xs text-subtle">Mejora del presupuesto</li>
+                <li class="border border-hairline px-3 py-1.5 text-xs text-subtle">Licitación y contratos</li>
+                <li class="border border-hairline px-3 py-1.5 text-xs text-subtle">Pliegos de alcance</li>
+              </ul>
+            </li>
+            <li>
+              <h3 class="border-b border-hairline pb-3 text-base">Sostenibilidad y técnica</h3>
+              <ul class="mt-5 flex flex-wrap gap-2">
+                <li class="border border-hairline px-3 py-1.5 text-xs text-subtle">LEED</li>
+                <li class="border border-hairline px-3 py-1.5 text-xs text-subtle">DGNB</li>
+                <li class="border border-hairline px-3 py-1.5 text-xs text-subtle">WELL</li>
+                <li class="border border-hairline px-3 py-1.5 text-xs text-subtle">Vivienda totalmente eléctrica</li>
+                <li class="border border-hairline px-3 py-1.5 text-xs text-subtle">BIM</li>
+              </ul>
+            </li>
+            <li>
+              <h3 class="border-b border-hairline pb-3 text-base">Real estate</h3>
+              <ul class="mt-5 flex flex-wrap gap-2">
+                <li class="border border-hairline px-3 py-1.5 text-xs text-subtle">Viabilidad y rentabilidad</li>
+                <li class="border border-hairline px-3 py-1.5 text-xs text-subtle">Ratios y cash flow</li>
+                <li class="border border-hairline px-3 py-1.5 text-xs text-subtle">Entornos multiculturales</li>
+                <li class="border border-hairline px-3 py-1.5 text-xs text-subtle">Español (nativo)</li>
+                <li class="border border-hairline px-3 py-1.5 text-xs text-subtle">Alemán (profesional completo)</li>
+                <li class="border border-hairline px-3 py-1.5 text-xs text-subtle">Inglés (profesional completo)</li>
+              </ul>
+            </li>
+          </ul>
+
+          <!-- Formación: lista en 2 columnas con líneas finas -->
+          <h3 class="eyebrow mt-20 text-subtle">Formación y colegiación</h3>
+          <ul class="mt-6 grid gap-x-8 border-t border-hairline text-sm leading-relaxed text-subtle tabular-nums md:grid-cols-2">
+            <li class="border-b border-hairline py-4 pr-6">2026 · Colegiada, Colegio Oficial de Arquitectos de Madrid (COAM)</li>
+            <li class="border-b border-hairline py-4 pr-6">2026 · Máster en Inteligencia Artificial para profesionales — thePower Business School</li>
+            <li class="border-b border-hairline py-4 pr-6">2023 · Project Management Basic Certification (GPM, según IPMA)</li>
+            <li class="border-b border-hairline py-4 pr-6">2022–2023 · Construcción y rehabilitación sostenibles — GeWeB (Gesellschaft für Weiterbildung im Bauwesen)</li>
+            <li class="border-b border-hairline py-4 pr-6">2017–2021 · M.Sc. Real Estate Management — Technische Universität Berlin</li>
+            <li class="border-b border-hairline py-4 pr-6">2017 y 2019 · Real Estate Investment &amp; Finance Workshop — Fordham University (Berlín y Nueva York)</li>
+            <li class="border-b border-hairline py-4 pr-6">2017–2026 · Miembro de la Architektenkammer Berlin</li>
+            <li class="border-b border-hairline py-4 pr-6">2000–2009 · Arquitecta Superior — ETSAM, Universidad Politécnica de Madrid (Erasmus en FH Frankfurt, 2005–2006)</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ========== 05 LINKEDIN (fondo negro) ========== -->
+      <section id="linkedin" class="bg-ink text-on-ink">
+        <div class="mx-auto max-w-7xl px-6 py-24 md:px-10 md:py-32">
+          <header class="mb-10 flex items-center gap-4">
+            <h2 class="eyebrow font-sans text-on-ink-muted">05 — LinkedIn</h2>
+            <span class="h-px flex-1 bg-on-ink-muted/40" aria-hidden="true"></span>
+          </header>
+          <p class="max-w-2xl text-2xl leading-snug sm:text-3xl">
             La trayectoria completa, recomendaciones y novedades, en LinkedIn.
           </p>
           <a
             href="https://www.linkedin.com/in/elisa-rodriguez-a658a713"
-            class="mt-8 inline-block bg-paper px-5 py-3 text-sm font-medium text-ink hover:bg-on-ink-muted"
-            >Ver perfil en LinkedIn</a
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mt-10 inline-flex items-center gap-3 border border-on-ink px-8 py-4 text-base font-medium transition-colors hover:bg-on-ink hover:text-ink"
           >
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" /><rect width="4" height="12" x="2" y="9" /><circle cx="4" cy="4" r="2" /></svg>
+            Ver perfil en LinkedIn
+          </a>
         </div>
       </section>
     </main>
 
-    <footer class="mx-auto max-w-5xl px-5 py-10 text-sm text-subtle">
-      <p>© 2026 Elisa Rodríguez Contreras · Madrid</p>
-      <h2 class="mt-6 font-medium text-ink">Aviso legal</h2>
-      <p class="mt-2 max-w-3xl">
-        Página personal de carácter informativo, sin actividad comercial.
-        Titular: Elisa Rodríguez Contreras, Madrid. Esta web no utiliza cookies
-        ni recoge datos personales. Los datos de proyectos se muestran de forma
-        resumida; los nombres de proyectos y empresas pertenecen a sus
-        respectivos titulares.
-      </p>
+    <!-- ========== PIE ========== -->
+    <footer class="bg-paper">
+      <div class="mx-auto max-w-7xl px-6 py-8 text-xs text-subtle md:px-10">
+        <div class="flex items-center justify-between gap-4">
+          <p class="tabular-nums">© 2026 Elisa Rodríguez Contreras · Madrid</p>
+          <a
+            href="https://www.linkedin.com/in/elisa-rodriguez-a658a713"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Ver perfil en LinkedIn"
+            class="transition-colors hover:text-ink"
+          >
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" /><rect width="4" height="12" x="2" y="9" /><circle cx="4" cy="4" r="2" /></svg>
+          </a>
+        </div>
+        <h2 class="mt-6 font-sans text-xs font-medium tracking-normal text-ink">Aviso legal</h2>
+        <p class="mt-2 max-w-3xl leading-relaxed">
+          Página personal de carácter informativo, sin actividad comercial. Titular: Elisa Rodríguez Contreras, Madrid. Esta web no utiliza cookies ni recoge datos personales. Los datos de proyectos se muestran de forma resumida; los nombres de proyectos y empresas pertenecen a sus respectivos titulares.
+        </p>
+      </div>
     </footer>
   </body>
 </html>
