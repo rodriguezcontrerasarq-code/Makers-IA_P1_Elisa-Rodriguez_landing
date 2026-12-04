@@ -7,10 +7,19 @@ https://rodriguezcontrerasarq-code.github.io/Makers-IA_P1_Elisa-Rodriguez_landin
 
 ## Tecnologías
 - HTML5 semántico
-- Tailwind CSS (cargado por CDN), con colores y tipografías definidos una sola vez en `@theme`
+- Tailwind CSS v4 (compilado con Tailwind CLI), con colores y tipografías definidos una sola vez en `@theme`
 - Diseño responsive, pensado primero para móvil
 - Sin JavaScript propio ni backend
 - Publicada con GitHub Pages
+
+## Cómo generar los estilos
+La configuración de Tailwind está en `input.css` y el resultado se guarda en `styles.css`.
+
+```bash
+npm install      # instala Tailwind (solo la primera vez)
+npm run dev      # regenera styles.css automáticamente mientras se edita index.html
+npm run build    # genera styles.css optimizado antes de publicar
+```
 
 ## Secciones
 Perfil · Sobre mí · Trayectoria y proyectos · Competencias y formación · LinkedIn
